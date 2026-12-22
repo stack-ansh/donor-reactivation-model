@@ -1,0 +1,9 @@
+# never commit donor data, scored donors or models
+data/*
+!data/README.md
+*.pkl
+*.csv
+*.pdf
+.ipynb_checkpoints/
+__pycache__/
+.venv/
